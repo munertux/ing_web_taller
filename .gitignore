@@ -10,5 +10,8 @@ Thumbs.db
 # Logs
 *.log
 
+# Documento Word de entrega (no se versiona)
+Documentacion_Carnicos_Abarrotes.docx
+
 # Node (por si en el futuro se añade tooling)
 node_modules/
