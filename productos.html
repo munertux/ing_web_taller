@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de productos · La Tradición</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LT</span>
+                <span class="brand-text">
+                    <strong>La Tradición</strong>
+                    <small>Cárnicos &amp; Abarrotes</small>
+                </span>
+            </a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html" class="active">Productos</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Catálogo de productos</h1>
+                <p>Carnes seleccionadas, embutidos artesanales y los abarrotes esenciales para tu despensa. Filtra por categoría para encontrar lo que necesitas.</p>
+            </div>
+        </section>
+
+        <section class="catalog">
+            <div class="container">
+                <div class="category-tabs" role="tablist" aria-label="Categorías de productos">
+                    <button class="category-tab is-active" data-category="todos" type="button">Todos</button>
+                    <button class="category-tab" data-category="res" type="button">Carne de res</button>
+                    <button class="category-tab" data-category="cerdo" type="button">Cerdo</button>
+                    <button class="category-tab" data-category="pollo" type="button">Pollo</button>
+                    <button class="category-tab" data-category="embutidos" type="button">Embutidos</button>
+                    <button class="category-tab" data-category="abarrotes" type="button">Abarrotes</button>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <article class="product-card" data-category="res">
+                        <div class="product-thumb" aria-hidden="true">RES</div>
+                        <div class="product-body">
+                            <span class="product-tag">Carne de res</span>
+                            <h3>Lomo fino</h3>
+                            <p class="product-desc">Corte premium, ideal para asar a la parrilla. Empacado al vacío por kilo.</p>
+                            <span class="product-price">$32.900 / kg</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="res">
+                        <div class="product-thumb" aria-hidden="true">RES</div>
+                        <div class="product-body">
+                            <span class="product-tag">Carne de res</span>
+                            <h3>Sobrebarriga</h3>
+                            <p class="product-desc">Perfecta para preparar al horno o sudada. Carne magra y sabrosa.</p>
+                            <span class="product-price">$24.500 / kg</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="res">
+                        <div class="product-thumb" aria-hidden="true">RES</div>
+                        <div class="product-body">
+                            <span class="product-tag">Carne de res</span>
+                            <h3>Carne molida especial</h3>
+                            <p class="product-desc">Molienda fresca del día, baja en grasa. Bandeja de 500 g.</p>
+                            <span class="product-price">$18.000</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cerdo">
+                        <div class="product-thumb" aria-hidden="true">CER</div>
+                        <div class="product-body">
+                            <span class="product-tag">Cerdo</span>
+                            <h3>Costilla de cerdo BBQ</h3>
+                            <p class="product-desc">Costilla cortada en porciones, lista para hornear o ahumar.</p>
+                            <span class="product-price">$22.000 / kg</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="cerdo">
+                        <div class="product-thumb" aria-hidden="true">CER</div>
+                        <div class="product-body">
+                            <span class="product-tag">Cerdo</span>
+                            <h3>Lomo de cerdo</h3>
+                            <p class="product-desc">Corte versátil para mechar o filetear. Carne tierna y jugosa.</p>
+                            <span class="product-price">$19.800 / kg</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="pollo">
+                        <div class="product-thumb" aria-hidden="true">POL</div>
+                        <div class="product-body">
+                            <span class="product-tag">Pollo</span>
+                            <h3>Pechuga de pollo</h3>
+                            <p class="product-desc">Pollo nacional 100% natural, sin antibióticos. Bandeja por kilo.</p>
+                            <span class="product-price">$15.500 / kg</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="pollo">
+                        <div class="product-thumb" aria-hidden="true">POL</div>
+                        <div class="product-body">
+                            <span class="product-tag">Pollo</span>
+                            <h3>Pollo entero</h3>
+                            <p class="product-desc">Pollo de campo de aproximadamente 1.8 kg, listo para hornear.</p>
+                            <span class="product-price">$24.000 / unidad</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="embutidos">
+                        <div class="product-thumb" aria-hidden="true">EMB</div>
+                        <div class="product-body">
+                            <span class="product-tag">Embutidos</span>
+                            <h3>Chorizo santarrosano</h3>
+                            <p class="product-desc">Receta artesanal, paquete de 6 unidades. Sabor tradicional ahumado.</p>
+                            <span class="product-price">$14.500</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="embutidos">
+                        <div class="product-thumb" aria-hidden="true">EMB</div>
+                        <div class="product-body">
+                            <span class="product-tag">Embutidos</span>
+                            <h3>Jamón ahumado</h3>
+                            <p class="product-desc">Tajado en lonjas, ideal para sándwiches y cuadritos. Bandeja de 250 g.</p>
+                            <span class="product-price">$11.900</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="abarrotes">
+                        <div class="product-thumb" aria-hidden="true">ABA</div>
+                        <div class="product-body">
+                            <span class="product-tag">Abarrotes</span>
+                            <h3>Arroz premium 5 kg</h3>
+                            <p class="product-desc">Arroz blanco de grano largo, empacado al vacío para mayor duración.</p>
+                            <span class="product-price">$28.000</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="abarrotes">
+                        <div class="product-thumb" aria-hidden="true">ABA</div>
+                        <div class="product-body">
+                            <span class="product-tag">Abarrotes</span>
+                            <h3>Aceite vegetal 3 L</h3>
+                            <p class="product-desc">Aceite de girasol prensado en frío. Botella PET reciclable.</p>
+                            <span class="product-price">$32.500</span>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="abarrotes">
+                        <div class="product-thumb" aria-hidden="true">ABA</div>
+                        <div class="product-body">
+                            <span class="product-tag">Abarrotes</span>
+                            <h3>Frijol cargamanto 1 kg</h3>
+                            <p class="product-desc">Frijol seco seleccionado, sin piedras. Listo para remojar y cocinar.</p>
+                            <span class="product-price">$8.700</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Cárnicos y Abarrotes La Tradición. Todos los derechos reservados.</p>
+            <p>Carrera 45 #12-34, Medellín · Tel. (604) 555-0123</p>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+</body>
+</html>
