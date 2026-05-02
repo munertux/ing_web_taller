@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto · La Tradición</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">LT</span>
+                <span class="brand-text">
+                    <strong>La Tradición</strong>
+                    <small>Cárnicos &amp; Abarrotes</small>
+                </span>
+            </a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="contacto.html" class="active">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contacto</h1>
+                <p>Escríbenos para hacer pedidos al por mayor, atender restaurantes o resolver cualquier duda. Te responderemos el mismo día hábil.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-grid">
+                <form class="contact-form" id="contact-form" novalidate>
+                    <div class="form-row">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" required minlength="3" autocomplete="name">
+                    </div>
+                    <div class="form-row">
+                        <label for="email">Correo electrónico</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-row">
+                        <label for="telefono">Teléfono / WhatsApp</label>
+                        <input type="tel" id="telefono" name="telefono" pattern="[0-9 +()-]{7,}" autocomplete="tel">
+                    </div>
+                    <div class="form-row">
+                        <label for="motivo">Motivo del contacto</label>
+                        <select id="motivo" name="motivo" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="pedido">Hacer un pedido</option>
+                            <option value="mayorista">Compra al por mayor</option>
+                            <option value="restaurante">Atención a restaurantes</option>
+                            <option value="otro">Otra consulta</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" required minlength="10" placeholder="Cuéntanos qué necesitas..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+
+                <aside class="contact-info">
+                    <div class="info-card">
+                        <h3>Dirección</h3>
+                        <p>Carrera 45 #12-34, local 102</p>
+                        <p>Medellín, Antioquia</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Teléfonos</h3>
+                        <p>Fijo: (604) 555-0123</p>
+                        <p>WhatsApp: 300 555 0123</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Horario de atención</h3>
+                        <p>Lunes a sábado: 7:00 a.m. – 7:00 p.m.</p>
+                        <p>Domingos y festivos: 8:00 a.m. – 1:00 p.m.</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Correo</h3>
+                        <p>ventas@latradicion.co</p>
+                        <p>mayoristas@latradicion.co</p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Cárnicos y Abarrotes La Tradición. Todos los derechos reservados.</p>
+            <p>Carrera 45 #12-34, Medellín · Tel. (604) 555-0123</p>
+        </div>
+    </footer>
+
+    <script src="js/contacto.js"></script>
+</body>
+</html>
